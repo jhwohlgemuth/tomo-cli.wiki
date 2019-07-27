@@ -1,0 +1,7 @@
+- [create-react-app](https://github.com/facebook/create-react-app/) Set up a modern web app by running one command.
+- [nwb](https://github.com/insin/nwb) A toolkit for React, Preact, Inferno & vanilla JS apps, React libraries and other npm modules for the web, with no configuration (until you need it)
+- [GatsbyJS](https://www.gatsbyjs.org/) A free and open source framework based on React that helps developers build blazing fast websites and apps
+- [Javali](https://javali.js.org/) Create a modern JavaScript library that uses ES6 + Jest
+- [Sagui](http://sagui.js.org/) Modern front-end development made easy
+- [Jarvis](https://github.com/willptswan/jarvis) A continually growing cross-platform CLI that helps with routine tasks and speeds up a few things.
+- [electron-react-boilerplate-minimal](https://github.com/f-prime/electron-react-boilerplate-minimal) An Electron + React boilerplate for minimalists using React Hooks. 
