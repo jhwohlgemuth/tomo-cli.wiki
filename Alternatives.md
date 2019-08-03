@@ -4,4 +4,6 @@
 - [Javali](https://javali.js.org/) Create a modern JavaScript library that uses ES6 + Jest
 - [Sagui](http://sagui.js.org/) Modern front-end development made easy
 - [Jarvis](https://github.com/willptswan/jarvis) A continually growing cross-platform CLI that helps with routine tasks and speeds up a few things.
-- [electron-react-boilerplate-minimal](https://github.com/f-prime/electron-react-boilerplate-minimal) An Electron + React boilerplate for minimalists using React Hooks. 
+- [electron-react-boilerplate-minimal](https://github.com/f-prime/electron-react-boilerplate-minimal) An Electron + React boilerplate for minimalists using React Hooks.
+- [React.js Boilerplate](https://www.reactboilerplate.com/) Quick setup for new performance oriented, offline–first React.js applications
+- [js-library-boilerplate-basic](https://github.com/hodgef/js-library-boilerplate-basic) Javascript Minimal Starter Boilerplate - Webpack 4, Babel 7, UMD, Unit Testing
