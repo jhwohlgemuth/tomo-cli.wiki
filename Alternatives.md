@@ -6,7 +6,7 @@
 - [GatsbyJS](https://www.gatsbyjs.org/) A free and open source framework based on React that helps developers build blazing fast websites and apps
 - [scaffolder](https://github.com/galElmalah/scaffolder) Extensible templates, managed with npm, compatible with Git
     ```bash
-    npx scaff create component componentName=MyComponent --folder MyApp`
+    npx scaff create component componentName=MyComponent --folder MyApp
     ```
 - [boilr](https://github.com/tmrts/boilr) Boilerplate template manager that generates files or directories from template repositories
     ```bash
