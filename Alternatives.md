@@ -2,6 +2,7 @@
 - [nwb](https://github.com/insin/nwb) A toolkit for React, Preact, Inferno & vanilla JS apps, React libraries and other npm modules for the web, with no configuration (until you need it)
 - [GatsbyJS](https://www.gatsbyjs.org/) A free and open source framework based on React that helps developers build blazing fast websites and apps
 - [scaffolder](https://github.com/galElmalah/scaffolder) Extensible templates, managed with npm, compatible with Git
+
     `npx scaff create component componentName=MyComponent --folder MyApp`
 - [boilr](https://github.com/tmrts/boilr) Boilerplate template manager that generates files or directories from template repositories
 - [Javali](https://javali.js.org/) Create a modern JavaScript library that uses ES6 + Jest
