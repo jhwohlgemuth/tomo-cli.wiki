@@ -1,8 +1,6 @@
 - [create-react-app](https://github.com/facebook/create-react-app/) Set up a modern web app by running one command.
     ```bash
     npx create-react-app my-app
-    cd my-app
-    npm start
     ```
 - [nwb](https://github.com/insin/nwb) A toolkit for React, Preact, Inferno & vanilla JS apps, React libraries and other npm modules for the web, with no configuration (until you need it)
 - [GatsbyJS](https://www.gatsbyjs.org/) A free and open source framework based on React that helps developers build blazing fast websites and apps
